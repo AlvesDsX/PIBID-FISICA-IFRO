@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Site institucional do programa PIBID para o curso de Licenciatura em Física do Instituto Federal de Rondônia - Campus Calama.">
+    <title>PIBID Física - IFRO Calama</title>
+    <!-- Google Fonts: Inter for Headings and Body, outfit for accents -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&family=Playfair+Display:ital,wght@1,600&display=swap"
+        rel="stylesheet">
+    <!-- Local CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Phosphor Icons for elegant UI icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+
+<body class="light-theme">
+    <!-- Component 4: Progress Indicator -->
+    <div id="scroll-progress-container">
+        <div id="scroll-progress-line"></div>
+    </div>
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <div class="logo">
+                <span class="logo-accent">PIBID</span><span class="logo-main">Física</span>
+                <span class="logo-tag">IFRO</span>
+            </div>
+            <nav class="nav-links">
+                <a href="#inicio" class="nav-link">Início</a>
+                <a href="#sobre" class="nav-link">Sobre o Programa</a>
+                <a href="#projetos" class="nav-link">Projetos</a>
+                <a href="#contato" class="nav-btn primary">Participe</a>
+                <button id="theme-toggle" class="nav-icon-btn" aria-label="Alternar tema">
+                    <i class="ph ph-moon"></i>
+                </button>
+            </nav>
+            <button class="mobile-menu-btn" aria-label="Abrir Menu">
+                <i class="ph ph-list"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="inicio" class="hero section">
+            <canvas id="hero-canvas"></canvas>
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-content fade-up">
+                        <div class="tagline">Licenciatura em Física • IFRO Calama</div>
+                        <h1 class="hero-title">
+                            Aperfeiçoando a <br>
+                            <span class="accent-serif">formação docente</span> <br>
+                            na educação básica.
+                        </h1>
+                        <p class="hero-subtitle">
+                            O Programa Institucional de Bolsa de Iniciação à Docência conecta a universidade à escola
+                            pública, transformando graduandos em educadores preparados e engajados no ensino da Física.
+                        </p>
+                        <div class="hero-actions">
+                            <a href="#sobre" class="btn primary btn-large">
+                                Conhecer o Projeto
+                            </a>
+                            <a href="#projetos" class="btn secondary btn-large">
+                                Ver Resultados
+                            </a>
+                        </div>
+
+                        <div class="hero-stats fade-up stagger-1">
+                            <div class="stat-item">
+                                <span class="stat-number">10+ anos</span>
+                                <span class="stat-label">de história no IFRO</span>
+                            </div>
+                            <div class="stat-divider"></div>
+                            <div class="stat-item">
+                                <span class="stat-number">150+</span>
+                                <span class="stat-label">licenciandos capacitados</span>
+                            </div>
+                            <div class="stat-divider"></div>
+                            <div class="stat-item">
+                                <span class="stat-number">100%</span>
+                                <span class="stat-label">ensino nas escolas públicas</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-visual fade-in">
+                        <div class="glass-card main-card">
+                            <div class="card-icon"><i class="ph ph-atom"></i></div>
+                            <h3>Iniciação à Docência</h3>
+                            <p>Inserção no contexto da escola pública desde o início da graduação.</p>
+                        </div>
+                        <div class="glass-card secondary-card card-float">
+                            <div class="card-icon"><i class="ph ph-users-three"></i></div>
+                            <h3>Ações em Grupo</h3>
+                            <p>Discussões orientadas voltadas ao processo pedagógico.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Sobre o PIBID -->
+        <section id="sobre" class="about section">
+            <div class="container">
+                <div class="section-header fade-up">
+                    <span class="section-caption">O PROJETO</span>
+                    <h2 class="section-title">O que é o PIBID?</h2>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-text fade-up">
+                        <p class="large-text">
+                            Uma iniciativa fundamental para o aperfeiçoamento e valorização da formação de professores
+                            no Brasil.
+                        </p>
+                        <br>
+                        <p class="body-text">
+                            O programa concede bolsas a alunos de licenciatura participantes de projetos de iniciação à
+                            docência desenvolvidos por Instituições de Educação Superior (IES) em parceria com escolas
+                            da rede pública.
+                        </p>
+                        <p class="body-text mt-4">
+                            No projeto do IFRO Campus Calama, nossos professores em formação participam de atividades
+                            teórico-práticas. O intuito é <strong>compreender os impactos da prática e das metodologias
+                                pedagógicas na vida dos alunos de Física.</strong>
+                        </p>
+                    </div>
+
+                    <div class="features-list">
+                        <div class="feature-item fade-up stagger-1">
+                            <div class="feature-icon"><i class="ph ph-chalkboard-teacher"></i></div>
+                            <div class="feature-content">
+                                <h4>Atuação na Escola</h4>
+                                <p>Promove a inserção dos estudantes no contexto real das escolas públicas.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item fade-up stagger-2">
+                            <div class="feature-icon"><i class="ph ph-graduation-cap"></i></div>
+                            <div class="feature-content">
+                                <h4>Supervisão Especializada</h4>
+                                <p>Orientação direta de docente universitário e professor preceptor na escola.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item fade-up stagger-3">
+                            <div class="feature-icon"><i class="ph ph-video-camera"></i></div>
+                            <div class="feature-content">
+                                <h4>Colaboração Online</h4>
+                                <p>Encontros síncronos regulares para discussões de métodos de ensino-aprendizagem.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Seção Equipe e Bolsistas -->
+        <section id="equipe" class="team section">
+            <div class="container">
+                <div class="section-header fade-up text-center">
+                    <span class="section-caption">NOSSA EQUIPE</span>
+                    <h2 class="section-title">Nossos Membros</h2>
+                    <p class="section-desc mt-4">Conheça os docentes e bolsistas que construíram a história do PIBID
+                        Física.</p>
+                </div>
+
+                <div class="quantum-grid">
+                    <!-- Edição 2014 - 2020 -->
+                    <div class="quantum-card fade-up q-active">
+                        <div class="quantum-glow"></div>
+                        <div class="quantum-content">
+                            <div class="q-header">
+                                <span class="q-syslog">[CICLO_01] // STATUS: ARQUIVADO</span>
+                                <span class="q-date">2014&mdash;2020</span>
+                            </div>
+                            <h4 class="q-title">Fase Inicial</h4>
+                            <p class="q-desc">Equipe precursora do programa, estabelecendo as primeiras raízes da
+                                iniciação à docência em Física no IFRO Calama.</p>
+                            <div class="q-nodes">
+                                <div class="q-node">
+                                    <i class="ph ph-cpu"></i> <span>Coord: Professor(a)</span>
+                                </div>
+                                <div class="q-node">
+                                    <i class="ph ph-git-branch"></i> <span>Sup: Div. Supervisores</span>
+                                </div>
+                                <div class="q-node">
+                                    <i class="ph ph-users"></i> <span>Estudantes: Em Levantamento</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Edição 2020 - 2022 -->
+                    <div class="quantum-card fade-up stagger-1 q-active">
+                        <div class="quantum-glow"></div>
+                        <div class="quantum-content">
+                            <div class="q-header">
+                                <span class="q-syslog">[CICLO_02] // STATUS: ARQUIVADO</span>
+                                <span class="q-date">2020&mdash;2022</span>
+                            </div>
+                            <h4 class="q-title">Ensino Remoto (Pandemia)</h4>
+                            <p class="q-desc">Ciclo focado em metodologias virtuais e EaD, sustentando o ensino de
+                                escolas públicas nos momentos mais críticos.</p>
+                            <div class="q-nodes">
+                                <div class="q-node">
+                                    <i class="ph ph-cpu"></i> <span>Coord: Paulo Renda</span>
+                                </div>
+                                <div class="q-node">
+                                    <i class="ph ph-git-branch"></i> <span>Sup: Marinalva Garcia, Adriele</span>
+                                </div>
+                                <div class="q-node">
+                                    <i class="ph ph-users"></i> <span>5 Estudantes Bolsistas</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Edição 2022 - 2024 -->
+                    <div class="quantum-card fade-up stagger-2 q-active">
+                        <div class="quantum-glow"></div>
+                        <div class="quantum-content">
+                            <div class="q-header">
+                                <span class="q-syslog">[CICLO_03] // STATUS: ATIVO</span>
+                                <span class="q-date">2022&mdash;2024</span>
+                            </div>
+                            <h4 class="q-title">Prática de Sala</h4>
+                            <p class="q-desc">Implementação de laboratórios práticos e oficinas presenciais com a maior
+                                equipe em atuação no programa.</p>
+                            <div class="q-nodes">
+                                <div class="q-node">
+                                    <i class="ph ph-cpu"></i> <span>Coord: Mauro G. Bezerra</span>
+                                </div>
+                                <div class="q-node">
+                                    <i class="ph ph-git-branch"></i> <span>Sup: Daiany, Maicon, Mcenroe</span>
+                                </div>
+                                <a href="javascript:void(0)" onclick="openModal('modal-bolsistas')" class="q-node">
+                                    <i class="ph ph-users"></i> <span style="font-weight: 500;">24 Estudantes
+                                        Bolsistas</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Projetos e Produções -->
+        <section id="projetos" class="projects section">
+            <div class="container">
+                <div class="section-header fade-up">
+                    <span class="section-caption">NOSSO TRABALHO</span>
+                    <h2 class="section-title">Portfólio de Projetos</h2>
+                    <p class="section-desc mt-4">Acompanhe a evolução, as metodologias aplicadas e os registros de
+                        nossas ações ao longo de cada ciclo do programa.</p>
+                </div>
+
+                <div class="portfolio-grid">
+                    <!-- Card 1: 2014/2020 -->
+                    <div class="portfolio-card fade-up">
+                        <div class="portfolio-bg"
+                            style="background-image: url('https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=80');">
+                        </div>
+                        <div class="portfolio-content">
+                            <div class="port-price">2014—2020</div>
+                            <h3 class="port-name">Fase Inicial</h3>
+                            <p class="port-desc">Estruturação no IFRO, integração com a rede estadual e levantamento de
+                                demandas.</p>
+                            <button onclick="openModal('modal-2014')" class="btn primary btn-full port-btn">Explorar
+                                Projeto</button>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: 2020/2022 -->
+                    <div class="portfolio-card fade-up stagger-1">
+                        <div class="portfolio-bg"
+                            style="background-image: url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80');">
+                        </div>
+                        <div class="portfolio-content">
+                            <div class="port-price">2020—2022</div>
+                            <h3 class="port-name">Ensino Remoto</h3>
+                            <p class="port-desc">Encontros síncronos, ferramentas digitais colaborativas e laboratórios
+                                virtuais.</p>
+                            <button onclick="openModal('modal-2020')" class="btn primary btn-full port-btn">Explorar
+                                Projeto</button>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: 2022/2024 -->
+                    <div class="portfolio-card fade-up stagger-2">
+                        <div class="portfolio-bg"
+                            style="background-image: url('https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=80');">
+                        </div>
+                        <div class="portfolio-content">
+                            <div class="port-price">2022—2024</div>
+                            <h3 class="port-name">Prática de Sala</h3>
+                            <p class="port-desc">Inovação ativa, vivência escolar presencial intensiva e produção
+                                acadêmica.</p>
+                            <button onclick="openModal('modal-2022')" class="btn primary btn-full port-btn">Explorar
+                                Projeto</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contato" class="contact section">
+            <div class="container">
+                <div class="section-header fade-up text-center">
+                    <h2 class="section-title contact-title">Entre em Contato</h2>
+                    <div class="contact-underline"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Left: Info -->
+                    <div class="contact-info fade-up stagger-1">
+                        <div class="info-item">
+                            <div class="info-icon"><i class="ph ph-map-pin"></i></div>
+                            <div class="info-text">
+                                <h4>Endereço</h4>
+                                <p>Curso de Licenciatura em Física<br>
+                                    IFRO Campus Porto Velho Calama<br>
+                                    Av. Calama, 4985 - Flodoaldo Pontes Pinto<br>
+                                    Porto Velho - RO</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon"><i class="ph ph-envelope-simple"></i></div>
+                            <div class="info-text">
+                                <h4>E-mail</h4>
+                                <p>pibid.fisica.calama@ifro.edu.br</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon"><i class="ph ph-whatsapp-logo"></i></div>
+                            <div class="info-text">
+                                <h4>Telefone</h4>
+                                <p>(69) 2182-8900</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Form -->
+                    <div class="contact-form-container fade-up stagger-2">
+                        <form class="contact-form" action="https://formspree.io/f/maqllaqw" method="POST">
+                            <input type="text" name="name" placeholder="Seu Nome Completo" required>
+                            <input type="email" name="email" placeholder="Seu E-mail" required>
+                            <input type="text" name="subject" placeholder="Assunto" required>
+                            <textarea name="message" placeholder="Sua Mensagem" rows="5" required></textarea>
+                            <button type="submit" class="btn contact-btn btn-full">Enviar Mensagem</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="mega-footer">
+        <div class="container mega-content">
+            <div class="mega-top">
+                <div class="mega-brand">
+                    <h2>IFRO CALAMA</h2>
+                    <p>Física &bull; Licenciatura &bull; PIBID</p>
+                </div>
+                <div class="mega-links">
+                    <div class="link-group">
+                        <h4>Navegação</h4>
+                        <a href="#inicio">Início</a>
+                        <a href="#sobre">Sobre o Programa</a>
+                        <a href="#equipe">Equipe</a>
+                        <a href="#projetos">Projetos</a>
+                    </div>
+                    <div class="link-group">
+                        <h4>Social & Docs</h4>
+                        <a href="#">MEC Gov</a>
+                        <a href="#">CAPES</a>
+                        <a href="#">Portal IFRO</a>
+                    </div>
+                </div>
+            </div>
+            <div class="mega-bottom">
+                <div class="logo">
+                    <span class="logo-accent">PIBID</span><span class="logo-main">Física</span>
+                </div>
+                <p>&copy; 2026 Instituto Federal de Rondônia. Construído com dedicação e excelência.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modais de Projetos -->
+    <div id="modal-2014" class="modal-overlay">
+        <div class="modal-content glass-card">
+            <button class="modal-close" aria-label="Fechar" onclick="closeModal('modal-2014')"><i
+                    class="ph ph-x"></i></button>
+            <h3 class="plan-name">Fase Inicial (2014—2020)</h3>
+            <p>Nesta fase inicial de estruturação, o programa PIBID Focou nos primeiros passos do programa e integração
+                com a rede estadual de ensino de Porto Velho.<br><br> As informações completas dessa edição poderão ser
+                anexadas aqui pelo coordenador de área futuramente.</p>
+            <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=80"
+                alt="Projeto 2014" style="width:100%; border-radius:8px; margin-top:20px;">
+        </div>
+    </div>
+
+    <div id="modal-2020" class="modal-overlay">
+        <div class="modal-content glass-card">
+            <button class="modal-close" aria-label="Fechar" onclick="closeModal('modal-2020')"><i
+                    class="ph ph-x"></i></button>
+            <h3 class="plan-name">Ensino Remoto (2020—2022)</h3>
+            <p>Durante o período sensível da pandemia, os encontros síncronos e a produção de material EaD mantiveram a
+                educação viva. Laboratórios virtuais foram massivamente utilizados e ensinados.<br><br> As informações
+                completas dessa edição poderão ser anexadas aqui pelo coordenador de área futuramente.</p>
+            <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80"
+                alt="Projeto 2020" style="width:100%; border-radius:8px; margin-top:20px;">
+        </div>
+    </div>
+
+    <div id="modal-2022" class="modal-overlay">
+        <div class="modal-content glass-card">
+            <button class="modal-close" aria-label="Fechar" onclick="closeModal('modal-2022')"><i
+                    class="ph ph-x"></i></button>
+            <h3 class="plan-name">Prática de Sala (2022—2024)</h3>
+            <p>Com o retorno integral do modelo presencial, as metodologias ativas e a prática em sala de aula voltaram
+                com força total para proporcionar um engajamento social entre os residentes e os alunos da escola
+                pública.<br><br> As informações completas dessa edição poderão ser anexadas aqui pelo coordenador de
+                área futuramente.</p>
+            <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=80"
+                alt="Projeto 2022" style="width:100%; border-radius:8px; margin-top:20px;">
+        </div>
+    </div>
+
+    <div id="modal-bolsistas" class="modal-overlay">
+        <div class="modal-content glass-card">
+            <button class="modal-close" aria-label="Fechar" onclick="closeModal('modal-bolsistas')"><i
+                    class="ph ph-x"></i></button>
+            <h3 class="plan-name">Equipe de Bolsistas (2022—2024)</h3>
+            <p>Lista dos estudantes de Licenciatura em Física que compuseram a equipe magna residente do PIBID nesta
+                edição.</p>
+
+            <div class="bolsistas-list mt-4">
+                <span class="bolsista-badge"><i class="ph ph-user"></i> Nome do Bolsista 1</span>
+                <span class="bolsista-badge"><i class="ph ph-user"></i> Nome do Bolsista 2</span>
+                <span class="bolsista-badge"><i class="ph ph-user"></i> Nome do Bolsista 3</span>
+                <span class="bolsista-badge"><i class="ph ph-user"></i> Nome do Bolsista 4</span>
+                <span class="bolsista-badge"><i class="ph ph-user"></i> Nome do Bolsista 5</span>
+                <span class="bolsista-badge"><i class="ph ph-user"></i> Nome do Bolsista 6</span>
+                <span class="bolsista-badge"><i class="ph ph-user"></i> Nome do Bolsista 7</span>
+                <span class="bolsista-badge"><i class="ph ph-user"></i> Nome do Bolsista 8</span>
+                <!-- Mais alunos podem ser adicionados aqui -->
+            </div>
+            <p class="mt-4" style="font-size: 0.85rem; color: var(--text-tertiary);">* A lista completa será atualizada
+                pelo coordenador do programa.</p>
+            <script src="script.js"></script>
+</body>
+
+</html>
